@@ -1,0 +1,14 @@
+D:\PRACTICE .NET\Note_api\Domain\bin\Debug\net10.0\Domain.deps.json
+D:\PRACTICE .NET\Note_api\Domain\bin\Debug\net10.0\Domain.runtimeconfig.json
+D:\PRACTICE .NET\Note_api\Domain\bin\Debug\net10.0\Domain.dll
+D:\PRACTICE .NET\Note_api\Domain\bin\Debug\net10.0\Domain.pdb
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.csproj.AssemblyReference.cache
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.dll
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\refint\Domain.dll
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.pdb
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\Domain.genruntimeconfig.cache
+D:\PRACTICE .NET\Note_api\Domain\obj\Debug\net10.0\ref\Domain.dll
